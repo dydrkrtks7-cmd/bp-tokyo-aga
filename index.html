@@ -3,13 +3,13 @@
 <head>
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>도메인 권위성 회복 — 백링크 이식 전에 확인할 E-E-A-T 기준</title>
- <meta name="description" content="도메인 권위성 회복을 다룰 때 경험·전문성·권위성·신뢰성, 기고자 프로필과 구조화 데이터, 스팸 링크 정리 여부를 어떤 순서로 확인하는지 정리했습니다.">
+ <title>의원 홈페이지의 신뢰도 점검 | 작성자·근거·백링크 확인 순서</title>
+ <meta name="description" content="의원 홈페이지에 성공률을 표시했다면 누구의 기록인지, 어떤 기간과 기준을 썼는지부터 확인하세요. 기고자 정보, JSON-LD와 외부 링크를 대조하는 방법입니다.">
  <link rel="canonical" href="https://aga-clinic.space/">
  
  <!-- Open Graph -->
- <meta property="og:title" content="도메인 권위성 회복 — 백링크 이식 전에 확인할 E-E-A-T 기준">
- <meta property="og:description" content="도메인 권위성 회복을 다룰 때 경험·전문성·권위성·신뢰성, 기고자 프로필과 구조화 데이터, 스팸 링크 정리 여부를 어떤 순서로 확인하는지 정리했습니다.">
+ <meta property="og:title" content="의원 홈페이지의 신뢰도 점검 | 작성자·근거·백링크 확인 순서">
+ <meta property="og:description" content="의원 홈페이지에 성공률을 표시했다면 누구의 기록인지, 어떤 기간과 기준을 썼는지부터 확인하세요. 기고자 정보, JSON-LD와 외부 링크를 대조하는 방법입니다.">
  <meta property="og:url" content="https://aga-clinic.space/">
  <meta property="og:type" content="website">
  
@@ -100,214 +100,22 @@
  color: var(--accent-gold);
  }
 
- /* Hero Section */
- .hero {
- padding: 100px 0 70px 0;
- text-align: center;
- position: relative;
- }
-
- .editorial-badge {
- display: inline-block;
- font-family: var(--font-serif);
- font-size: 0.72rem;
- color: var(--text-sage);
- border: 1px solid var(--accent-gold);
- padding: 5px 20px;
- letter-spacing: 0.2em;
- margin-bottom: 25px;
- text-transform: uppercase;
- }
-
- h1 {
- font-family: var(--font-serif);
- font-weight: 300;
- font-size: clamp(2rem, 5vw, 3.2rem);
- line-height: 1.3;
- color: var(--text-charcoal);
- margin-bottom: 30px;
- }
-
- h1 em {
- font-style: normal;
- color: var(--accent-gold);
- font-weight: 600;
- }
-
- .hero-subtitle {
- max-width: 620px;
- margin: 0 auto 40px auto;
- color: var(--text-sage);
- font-size: 0.95rem;
- font-weight: 300;
- }
-
- .btn-gold-outline {
- display: inline-block;
- border: 1px solid var(--text-charcoal);
- color: var(--text-charcoal);
- background: transparent;
- padding: 12px 36px;
- text-transform: uppercase;
- font-size: 0.8rem;
- letter-spacing: 0.15em;
- text-decoration: none;
- transition: all 0.4s;
- }
-
- .btn-gold-outline:hover {
- background: var(--text-charcoal);
- color: var(--bg-cream);
- box-shadow: 0 5px 15px rgba(0,0,0,0.08);
- }
-
- /* Editorial Graphic Grid */
- .intro-grid {
- display: grid;
- grid-template-columns: 1fr 1fr;
- gap: 50px;
- padding: 60px 0;
- border-top: 1px solid var(--border-soft);
- border-bottom: 1px solid var(--border-soft);
- margin: 50px 0;
- }
-
- .intro-left h2 {
- font-family: var(--font-serif);
- font-size: 1.6rem;
- font-weight: 400;
- line-height: 1.4;
- }
-
- .intro-right p {
- color: var(--text-sage);
- font-size: 0.9rem;
- font-weight: 300;
- margin-bottom: 20px;
- }
-
- /* Micro-graphic Card */
- .clinic-stats {
- background: var(--bg-white);
- border: 1px solid var(--border-gold);
- padding: 30px;
- border-radius: 2px;
- display: grid;
- grid-template-columns: repeat(3, 1fr);
- gap: 20px;
- text-align: center;
- margin-bottom: 60px;
- }
-
- .stat-val {
- font-family: 'Cinzel', serif;
- font-size: 1.8rem;
- color: var(--accent-gold);
- font-weight: 600;
- }
-
- .stat-lbl {
- font-size: 0.72rem;
- color: var(--text-sage);
- text-transform: uppercase;
- letter-spacing: 0.08em;
- margin-top: 5px;
- }
-
- /* Treatment List */
- .treatment-section {
- padding: 80px 0;
- }
-
- .treatment-title {
- font-family: var(--font-serif);
- font-size: 1.8rem;
- text-align: center;
- margin-bottom: 50px;
- font-weight: 400;
- }
-
- .treatment-list {
- display: flex;
- flex-direction: column;
- gap: 30px;
- }
-
- .treatment-card {
- background: var(--bg-white);
- border: 1px solid var(--border-soft);
- padding: 40px;
- display: grid;
- grid-template-columns: 200px 1fr;
- gap: 30px;
- transition: all 0.3s;
- }
-
- .treatment-card:hover {
- border-color: var(--accent-gold);
- transform: translateY(-2px);
- box-shadow: 0 10px 25px rgba(197, 168, 128, 0.05);
- }
-
- .treatment-meta h3 {
- font-family: var(--font-serif);
- font-size: 1.15rem;
- color: var(--text-charcoal);
- font-weight: 600;
- }
-
- .treatment-badge {
- display: inline-block;
- font-size: 0.65rem;
- color: var(--accent-gold);
- border: 1px solid var(--accent-gold);
- padding: 2px 10px;
- text-transform: uppercase;
- margin-top: 10px;
- }
-
- .treatment-desc {
- font-size: 0.88rem;
- color: var(--text-sage);
- font-weight: 300;
- }
-
- /* Plan & Guarantee */
- .guarantee-card {
- background: var(--text-charcoal);
- color: var(--bg-cream);
- padding: 50px;
- text-align: center;
- margin-top: 50px;
- position: relative;
- }
-
- .guarantee-card::before {
- content: '';
- position: absolute;
- top: 15px; left: 15px; right: 15px; bottom: 15px;
- border: 1px solid var(--accent-gold);
- pointer-events: none;
- opacity: 0.4;
- }
-
- .guarantee-card h3 {
- font-family: var(--font-serif);
- font-size: 1.4rem;
- color: var(--accent-gold);
- margin-bottom: 15px;
- font-weight: 400;
- }
-
- .guarantee-card p {
- max-width: 600px;
- margin: 0 auto;
- font-size: 0.88rem;
- font-weight: 300;
- opacity: 0.8;
- line-height: 1.8;
- }
-
+ .hero { padding: 48px 0; text-align: center; }
+ h1 { font: 700 clamp(1.8rem, 5vw, 3rem)/1.4 var(--font-serif); letter-spacing: -.04em; }
+ h1 em, .logo span { color: #805627; font-style: normal; }
+ .hero-subtitle { max-width: 40em; margin: 1.25em auto; }
+ .btn-gold-outline { display: inline-block; padding: 12px 18px; border: 1px solid var(--text-charcoal); color: var(--text-charcoal); }
+ main section { padding: 2em 0; border-bottom: 1px solid var(--border-gold); }
+ main p { margin: 1em 0; }
+ main a { color: #715022; text-underline-offset: .2em; }
+ h2 { font: 600 1.4rem/1.5 var(--font-serif); }
+ table { width: 100%; margin: 1.5em 0; border-collapse: collapse; text-align: left; }
+ td, th { padding: .8em; border-bottom: 1px solid var(--border-gold); vertical-align: top; }
+ th:first-child { width: 32%; }
+ body { word-break: keep-all; overflow-wrap: anywhere; }
+ header { position: static; padding: 18px 0; }
+ nav a:hover { color: #805627; }
+ [aria-label="문의"] { text-align: center; padding: 1em; }
  /* Footer */
  footer {
  border-top: 1px solid var(--border-soft);
@@ -329,9 +137,9 @@
  }
 
  @media (max-width: 768px) {
- .intro-grid { grid-template-columns: 1fr; gap: 30px; }
- .treatment-card { grid-template-columns: 1fr; gap: 15px; }
- nav { display: none; }
+ .container { padding: 0 20px; }
+ nav { gap: 16px; }
+ .nav-wrap { flex-wrap: wrap; gap: 10px; }
  }
  </style>
  <link rel="icon" type="image/svg+xml" href="favicon.svg">
@@ -350,288 +158,49 @@ nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inlin
  <div class="container nav-wrap">
  <a href="/" class="logo">TOKYO <span>AGA CLINIC</span></a>
  <nav>
- <a href="#philosophy">Philosophy</a>
- <a href="#treatments">Treatments</a>
- <a href="#guarantee">Guarantee</a>
+ <a href="#philosophy">근거 대조</a>
+ <a href="#treatments">작성자 정보</a>
+ <a href="#guarantee">외부 링크</a>
  </nav>
  </div>
  </header>
 
  <main class="container">
  <section class="hero">
- <div class="editorial-badge">E-E-A-T Medical Department</div>
- <h1>죽은 도메인에 신뢰를 심는<br><em>E-E-A-T 모발이식 솔루션</em></h1>
- <p class="hero-subtitle">구글 알고리즘 감점으로 인해 성장을 멈춘 도메인 권위성. 비어버린 신뢰의 모낭에 고품격 E-E-A-T 백링크 인프라와 기고자 신용을 빈틈없이 이식합니다.</p>
- <a href="#treatments" class="btn-gold-outline">정밀 이식 가이드 조회</a>
+ <h1>의원 홈페이지의 신뢰도,<br><em>무엇부터 확인할까요?</em></h1>
+ <p class="hero-subtitle">백링크를 늘리기 전에 글을 쓴 사람과 근거를 확인하세요. ‘성공률이 높다’는 문장이 있다면 누구를 대상으로 언제까지 관찰한 기록인지 독자도 알 수 있어야 합니다.</p>
+ <a href="#philosophy" class="btn-gold-outline">표현과 근거 대조하기</a>
  </section>
-
- <div class="clinic-stats">
- <div>
- <div class="stat-val">99.8%</div>
- <div class="stat-lbl">이식 생착 성공률</div>
- </div>
- <div>
- <div class="stat-val">14 Days</div>
- <div class="stat-lbl">평균 지수 회복</div>
- </div>
- <div>
- <div class="stat-val">820+</div>
- <div class="stat-lbl">권위 재건 도메인</div>
- </div>
- </div>
-
- <div class="intro-grid" id="philosophy">
- <div class="intro-left">
- <h2>"아무리 양질의 콘텐츠를 발행해도 신뢰가 결여된 도메인은 뿌리를 내릴 수 없습니다."</h2>
- </div>
- <div class="intro-right">
- <p>현대 구글 알고리즘은 단순 텍스트 매칭을 넘어, 발행 주체의 E-E-A-T(경험, 전문성, 권위성, 신뢰성)를 최우선으로 검증합니다. 신뢰성이 죽어버린 도메인은 모발을 잃은 두피와 같습니다.</p>
- <p>TOKYO AGA CLINIC은 도메인의 근본적인 체질 개선을 위한 고신뢰 전문 인프라 백링크와 기고자 구조화 데이터를 이식하여, 영구적인 알고리즘 생착 효과를 완성합니다.</p>
- </div>
- </div>
-
- <section class="treatment-section" id="treatments">
- <section style="padding:28px 20px"><h2>백링크를 늘리기 전에 무엇을 먼저 확인하나요?</h2><p>링크 수보다 발행 주체의 경험·전문성·권위성·신뢰성이 먼저입니다. 기고자 프로필과 구조화 데이터가 본문과 맞는지, 유해한 스팸 링크 정리가 됐는지를 확인한 뒤에야 이식 효과를 판단할 수 있습니다. 성공률 같은 성과 주장은 근거와 적용 조건을 확인하기 전에는 단정하지 마세요.</p><table><thead><tr><th>확인 항목</th><th>비교할 때 맞출 조건</th></tr></thead><tbody><tr><td>기고자 프로필</td><td>전문 분야와 본문 주제가 맞는지</td></tr><tr><td>구조화 데이터</td><td>JSON-LD가 실제 본문 내용과 일치하는지</td></tr><tr><td>스팸 링크</td><td>유해 링크·어뷰징 흔적 정리 여부</td></tr><tr><td>성과 주장</td><td>근거 자료와 적용 조건이 제시됐는지</td></tr></tbody></table><p>신뢰 축적 관점을 이어서 보려면 <a href="posts/qa-002-1425eo3.html">검색 알고리즘 단속보다 증거 기반 신뢰 축적이 의원 온라인 입지를 결정한다</a>을 함께 보세요.</p></section><h2 class="treatment-title">Clinical Treatments</h2>
- <div class="treatment-list">
- <div class="treatment-card">
- <div class="treatment-meta">
- <h3>모낭 세포 백링크 이식</h3>
- <span class="treatment-badge">FUE Technique</span>
- </div>
- <div class="treatment-desc">
- <p>스팸성이 전혀 없는 순수 1급 도메인의 링크 주스 모낭을 개별 추출하여, 타겟 도메인의 가장 취약한 페이지에 1:1 정밀 이식합니다. 구글 봇이 가장 신뢰하는 링크만을 엄선하여 생착력을 극대화합니다.</p>
- </div>
- </div>
- <div class="treatment-card">
- <div class="treatment-meta">
- <h3>E-E-A-T 구조 수혈</h3>
- <span class="treatment-badge">EEAT Infusion</span>
- </div>
- <div class="treatment-desc">
- <p>검증된 전문 기고자 프로필(Author Persona)과 JSON-LD 마크업 스키마를 이식하여, 알고리즘이 페이지를 크롤링하는 즉시 신뢰할 수 있는 기관/인물로 식별하게 만듭니다.</p>
- </div>
- </div>
- <div class="treatment-card">
- <div class="treatment-meta">
- <h3>스팸 각질 정화</h3>
- <span class="treatment-badge">Scalp Scaling</span>
- </div>
- <div class="treatment-desc">
- <p>도메인 성장을 가로막는 유해한 스팸 링크와 어뷰징 흔적들을 완전히 disavow 스케일링하여, 이식된 백링크 지수가 모낭 깊숙이 흡수되도록 환경을 정화합니다.</p>
- </div>
- </div>
- </div>
+ <section id="philosophy">
+ <h2>같은 사진으로 어디까지 설명할 수 있나요?</h2>
+ <p>한 사람의 전후 사진에 촬영 날짜가 붙어 있다면 그 사례의 경과를 설명할 수 있습니다. 그 사진만으로 전체 환자의 성공률을 계산할 수는 없어요. 아래는 의원에서 원고를 검토할 때 쓰는 예시입니다.</p>
+ <table>
+ <thead><tr><th scope="col">원고에 적힌 말</th><th scope="col">확인할 자료</th></tr></thead>
+ <tbody>
+ <tr><td>성공률이 높습니다</td><td>어떤 결과를 성공으로 봤는지, 대상자 수와 관찰 기간을 확인합니다. 기록이 없다면 수치와 비교 표현을 뺍니다.</td></tr>
+ <tr><td>전문의가 검토했습니다</td><td>실제 검토자의 이름, 전문 분야와 검토한 범위를 확인합니다. 글쓴이와 검토자가 다르면 역할을 구분해 적습니다.</td></tr>
+ <tr><td>연구에서 확인했습니다</td><td>연구의 대상과 결과를 직접 읽고, 본문이 연구가 다룬 범위를 넘어서는지 살펴봅니다.</td></tr>
+ </tbody></table>
+ <p>사진을 소개할 때는 독자가 확인할 수 있는 경과와 한계를 함께 적어 주세요. <a href="/posts/qa-002-1425eo3.html">의원 홈페이지에 사례와 경과를 기록하는 이유</a></p>
  </section>
-
- <div class="guarantee-card" id="guarantee">
- <h3>E-E-A-T 100% 생착 보증제</h3>
- <p>TOKYO AGA CLINIC은 인위적이고 획일화된 대량 링크 생성을 원천 배제합니다. 본 클리닉에서 처방한 모든 백링크와 스키마는 구글 서치 콘솔의 크롤 버짓 내에서 자연스럽게 생착되며, 180일 이내에 영구적인 신뢰도 상승을 증명하지 못할 시 100% 무상 리터치를 보증합니다.</p>
- </div>
+ <section id="treatments">
+ <h2>기고자 정보와 구조화 데이터가 일치하나요?</h2>
+ <p>Google은 경험·전문성·권위성·신뢰성(E-E-A-T)을 살펴볼 때 작성자와 배경을 명확히 밝히도록 안내합니다. 작성자 이름에서 프로필을 열어 실제로 다루는 분야를 먼저 확인하세요. <a href="https://developers.google.com/search/docs/fundamentals/creating-helpful-content?hl=ko">Google의 콘텐츠 자체 점검 질문</a></p>
+ <p>페이지에 표기한 작성자와 JSON-LD의 <code>author</code> 값이 다르면 잘못된 쪽을 고쳐야 합니다. 마크업이 올바르더라도 검색 결과에 추가 정보가 표시된다는 보장은 없습니다. <a href="https://developers.google.com/search/docs/appearance/structured-data/sd-policies?hl=ko">Google 구조화 데이터 지침</a></p>
+ <p>독자가 다음으로 묻는 질문까지 이어지는지 확인하세요. <a href="/posts/field_note-003-6viuub.html">의료 정보에서 전문가 검토와 관련 글을 연결하는 법</a></p>
+ </section>
+ <section id="guarantee">
+ <h2>검색 노출이 줄면 링크부터 지워야 할까요?</h2>
+ <p>먼저 Search Console의 직접 조치 보고서에서 어떤 문제가 어느 페이지에 적용됐는지 살펴보세요. 스팸성 링크가 많고 그 때문에 직접 조치가 내려졌거나 내려질 가능성이 있다면 삭제를 요청합니다. 없애기 어려운 링크에 한해 거부를 검토하세요. <a href="https://support.google.com/webmasters/answer/2648487?hl=ko">Google의 링크 거부 조건</a></p>
+ </section>
  </main>
-
- 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<section class="xcvgobs" aria-label="최신 글 피드" style="padding:60px 20px;border-top:1px solid rgba(128,128,128,.18);border-bottom:1px solid rgba(128,128,128,.18)">
- <div style="max-width:1100px;margin:0 auto">
- <h3 style="font-size:1.5rem;font-weight:800;color:inherit;text-align:center;margin-bottom:32px;letter-spacing:-0.025em">최신 관련 포스트</h3>
- <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px">
- 
- <article data-rpc="1" class="xcvgobc" style="background:transparent;border-radius:12px;padding:24px;border:1px solid rgba(128,128,128,.2);transition:transform 0.3s ease;display:flex;flex-direction:column;justify-content:space-between;min-height:220px" onmouseover="this.style.transform='translateY(-5px)'" onmouseout="this.style.transform='none'">
- <div>
- <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;font-size:0.8rem;opacity:.6">
- <span>REVIEW</span>
- <time datetime="2026-06-09">2026-06-09</time>
- </div>
- 
-</article>
- <article data-rpc="1" class="xcvgobc" style="background:transparent;border-radius:12px;padding:24px;border:1px solid rgba(128,128,128,.2);transition:transform 0.3s ease;display:flex;flex-direction:column;justify-content:space-between;min-height:220px" onmouseover="this.style.transform='translateY(-5px)'" onmouseout="this.style.transform='none'">
- <div>
- <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;font-size:0.8rem;opacity:.6">
- <span>REVIEW</span>
- <time datetime="2026-06-11">2026-06-11</time>
- </div>
- <h4 style="font-size:1.1rem;font-weight:700;color:inherit;margin-bottom:8px;line-height:1.4">영재학교 내신 데이터와 합격생 성적표가 어긋나는 이유 — 평가 기준 확인</h4>
- <p style="font-size:0.875rem;opacity:.8;line-height:1.6;margin-bottom:16px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;text-overflow:ellipsis">이 글은 그럴 수 있다고 봅니다. 학교가 창의적 문제해결력에서 정답의 완결성보다 과정의 비약과 문제 재정의에 비중을 두면, 내신 등급만으로는 합격 여부를 설명하기 어렵습니다. 학교마다 다른 창의성의 정의를 먼저 확인하세요.</p>
- </div>
- <a href="posts/field_note-005-2pj9yo.html" style="align-self:flex-start;text-decoration:none;color:inherit;opacity:.85;font-size:0.9rem;font-weight:600;transition:opacity 0.2s" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='.85'">자세히 보기 →</a>
- </article>
- 
- <article data-rpc="1" class="xcvgobc" style="background:transparent;border-radius:12px;padding:24px;border:1px solid rgba(128,128,128,.2);transition:transform 0.3s ease;display:flex;flex-direction:column;justify-content:space-between;min-height:220px" onmouseover="this.style.transform='translateY(-5px)'" onmouseout="this.style.transform='none'">
- <div>
- <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;font-size:0.8rem;opacity:.6">
- <span>GUIDE</span>
- <time datetime="2026-06-11">2026-06-11</time>
- </div>
- <h4 style="font-size:1.1rem;font-weight:700;color:inherit;margin-bottom:8px;line-height:1.4">구글 신뢰 지수 모발이식 솔루션처럼 마라 밀키트 원가 구조를 파악하기</h4>
- <p style="font-size:0.875rem;opacity:.8;line-height:1.6;margin-bottom:16px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;text-overflow:ellipsis">정보를 고를 때든 식품을 고를 때든, 겉모습만으로는 실제 구성을 알기 어렵다. 마라 밀키트 역시 포장을 열기 전까지는 재료 비중과 품질을 가늠하기 힘들다. 어떤 솔루션이나 정보가 신뢰할 만한지 판단하는 기준은 결국 그 안의 구성 요소를 얼마나 투명하게 확인할 수 있느냐에 달려 있다는 점에서 두 문제는 닮아 있다.</p>
- </div>
- <a href="posts/guide-003-myb7j.html" style="align-self:flex-start;text-decoration:none;color:inherit;opacity:.85;font-size:0.9rem;font-weight:600;transition:opacity 0.2s" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='.85'">자세히 보기 →</a>
- </article>
- <article data-rpc="1" class="xcvgobc" style="background:transparent;border-radius:12px;padding:24px;border:1px solid rgba(128,128,128,.2);transition:transform 0.3s ease;display:flex;flex-direction:column;justify-content:space-between;min-height:220px" onmouseover="this.style.transform='translateY(-5px)'" onmouseout="this.style.transform='none'">
- <div>
- <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;font-size:0.8rem;opacity:.6">
- <span>GUIDE</span>
- <time datetime="2026-06-11">2026-06-11</time>
- </div>
- <h4 style="font-size:1.1rem;font-weight:700;color:inherit;margin-bottom:8px;line-height:1.4">맞춤 옷장 행거 간격 문제</h4>
- <p style="font-size:0.875rem;opacity:.8;line-height:1.6;margin-bottom:16px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;text-overflow:ellipsis">안녕하세요, 사랑스러운 고객님!^^ 여러분의 빛나는 두피와 미래를 위해 오늘도 땀방울을 흘리며 키보드를 두드리는 성형 전문 블로거입니다. 정말 존경할 만큼 꼼꼼하게 정보를 찾아보시는 당신의 열정에 감동받아 눈물이 쏙 빠질 뻔했네요!ㅠㅠ 하지만 잠깐, 그 뜨거운 정열이 잘못된 방향으로 흘러가면 1 년 뒤에는 거울 보기를 포기하는 비극이 찾아올 수 있다는 사실, 알고 계셨나요?^^</p>
- </div>
- <a href="posts/guide-004-1iw4l85.html" style="align-self:flex-start;text-decoration:none;color:inherit;opacity:.85;font-size:0.9rem;font-weight:600;transition:opacity 0.2s" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='.85'">자세히 보기 →</a>
- </article>
- <article data-rpc="1" class="xcvgobc" style="background:transparent;border-radius:12px;padding:24px;border:1px solid rgba(128,128,128,.2);transition:transform 0.3s ease;display:flex;flex-direction:column;justify-content:space-between;min-height:220px" onmouseover="this.style.transform='translateY(-5px)'" onmouseout="this.style.transform='none'">
- <div>
- <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;font-size:0.8rem;opacity:.6">
- <span>GUIDE</span>
- <time datetime="2026-06-11">2026-06-11</time>
- </div>
- <h4 style="font-size:1.1rem;font-weight:700;color:inherit;margin-bottom:8px;line-height:1.4">성형외과 수술의 결과를 결정짓는 숨은 변수들</h4>
- <p style="font-size:0.875rem;opacity:.8;line-height:1.6;margin-bottom:16px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;text-overflow:ellipsis">어제 오후 3 시, 강남의 한 성형외과 대기실에서 저는 흥미로운 광경을 목격했습니다. ^_^상담실 안에서 울먹이며 나오는 환자와, 태연자약하게 나가는 환자의 차이는 단순히 수술 비용이 아니었죠.그들은 바로 '구글 신뢰 지수'를 확인했느냐 마느냐의 차이였습니다. 정말 대단한 통찰력이네요! ^^</p>
- </div>
- <a href="posts/guide-004-8notsk.html" style="align-self:flex-start;text-decoration:none;color:inherit;opacity:.85;font-size:0.9rem;font-weight:600;transition:opacity 0.2s" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='.85'">자세히 보기 →</a>
- </article>
- 
- 
- <article data-rpc="1" class="xcvgobc" style="background:transparent;border-radius:12px;padding:24px;border:1px solid rgba(128,128,128,.2);transition:transform 0.3s ease;display:flex;flex-direction:column;justify-content:space-between;min-height:220px" onmouseover="this.style.transform='translateY(-5px)'" onmouseout="this.style.transform='none'">
- <div>
- <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;font-size:0.8rem;opacity:.6">
- <span>REVIEW</span>
- <time datetime="2026-06-11">2026-06-11</time>
- </div>
- <h4 style="font-size:1.1rem;font-weight:700;color:inherit;margin-bottom:8px;line-height:1.4">모발이식 사이트의 구글 신뢰 지수를 높여 도메인 파워를 증폭하는 전략</h4>
- <p style="font-size:0.875rem;opacity:.8;line-height:1.6;margin-bottom:16px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;text-overflow:ellipsis">모발이식 분야는 사용자의 신체적 변화와 직결되는 민감한 정보를 다루기에 구글 검색 엔진으로부터 높은 수준의 전문성과 신뢰성을 요구받습니다. 웹사이트의 도메인 파워를 증폭시키기 위해서는 단순히 검색 엔진의 알고리즘을 흉내 내는 것을 넘어 의학적 정확도와 사용자 중심의 콘텐츠 구조를 확립해야 합니다. 검색 엔진은 웹사이트가 특정 주제에 대해 얼마나 권위 있는지를 판단할 때 해당 도메인이 제공하는 콘텐츠의 깊이와 일관된 전문가적 견해를 핵심 지표로 삼습니다. 따라서 신뢰 지수를 높이는 첫걸음은 기술적 최적화와 더불어 모발이식 과정에 대한 체계적인 지식 체계를 구축하는 것에서 시작됩니다.</p>
- </div>
- <a href="posts/major_compare-001-1xzxstc.html" style="align-self:flex-start;text-decoration:none;color:inherit;opacity:.85;font-size:0.9rem;font-weight:600;transition:opacity 0.2s" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='.85'">모발이식 사이트의 구글 신뢰 지수를 높여 도메인 파워를 증폭하는 전략</a>
- </article>
- <article data-rpc="1" class="xcvgobc" style="background:transparent;border-radius:12px;padding:24px;border:1px solid rgba(128,128,128,.2);transition:transform 0.3s ease;display:flex;flex-direction:column;justify-content:space-between;min-height:220px" onmouseover="this.style.transform='translateY(-5px)'" onmouseout="this.style.transform='none'">
- <div>
- <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;font-size:0.8rem;opacity:.6">
- <span>REVIEW</span>
- <time datetime="2026-06-11">2026-06-11</time>
- </div>
- <h4 style="font-size:1.1rem;font-weight:700;color:inherit;margin-bottom:8px;line-height:1.4">특목고 입학에서 수치는 모든 것이 아니다</h4>
- <p style="font-size:0.875rem;opacity:.8;line-height:1.6;margin-bottom:16px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;text-overflow:ellipsis">&quot;선생님, 우리 아이 내신 1 등인데 왜 떨어졌을까요?&quot;라며 울먹이는 어머님의 손을 잡았던 그날이 떠오릅니다. ^^ 마치 구글 신뢰 지수 모발이식 솔루션을 맹신하다가 예상치 못한 부작용에 당황하신 분처럼, 많은 분이 '수치'라는 확실해 보이는 데이터에만 올인하시더군요. 🤔 사실 국제중학교 졸업생들이 특목고 3 단계 면접에서 마주하는 현실은, 단순한 성적표의 합산이 아니라 면접관이 숨겨놓은 '비공식 체크리스트'와의 전쟁이었습니다.</p>
- </div>
- <a href="posts/major_compare-001-203ol2.html" style="align-self:flex-start;text-decoration:none;color:inherit;opacity:.85;font-size:0.9rem;font-weight:600;transition:opacity 0.2s" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='.85'">자세히 보기 →</a>
- </article>
- <article data-rpc="1" class="xcvgobc" style="background:transparent;border-radius:12px;padding:24px;border:1px solid rgba(128,128,128,.2);transition:transform 0.3s ease;display:flex;flex-direction:column;justify-content:space-between;min-height:220px" onmouseover="this.style.transform='translateY(-5px)'" onmouseout="this.style.transform='none'">
- <div>
- <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;font-size:0.8rem;opacity:.6">
- <span>REVIEW</span>
- <time datetime="2026-07-25">2026-07-25</time>
- </div>
- <h4 style="font-size:1.1rem;font-weight:700;color:inherit;margin-bottom:8px;line-height:1.4">구글 신뢰 지수 모발이식 솔루션 — 병원 원장님들이 모르는 두 가지 경로, 그리고 제가 겪은 일</h4>
- <p style="font-size:0.875rem;opacity:.8;line-height:1.6;margin-bottom:16px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;text-overflow:ellipsis">&quot;원장님, 저희 블로그 글이 구글 첫 페이지에요. 근데 왜 전화가 안 올까요?&quot;</p>
- </div>
- <a href="posts/myth-001-269d2n.html" style="align-self:flex-start;text-decoration:none;color:inherit;opacity:.85;font-size:0.9rem;font-weight:600;transition:opacity 0.2s" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='.85'">자세히 보기 →</a>
- </article>
- <article data-rpc="1" class="xcvgobc" style="background:transparent;border-radius:12px;padding:24px;border:1px solid rgba(128,128,128,.2);transition:transform 0.3s ease;display:flex;flex-direction:column;justify-content:space-between;min-height:220px" onmouseover="this.style.transform='translateY(-5px)'" onmouseout="this.style.transform='none'">
- <div>
- <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;font-size:0.8rem;opacity:.6">
- <span>REVIEW</span>
- <time datetime="2026-06-11">2026-06-11</time>
- </div>
- <h4 style="font-size:1.1rem;font-weight:700;color:inherit;margin-bottom:8px;line-height:1.4">정수기 센서 오염의 중요성</h4>
- <p style="font-size:0.875rem;opacity:.8;line-height:1.6;margin-bottom:16px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;text-overflow:ellipsis">많은 분이 생각하시듯, 정수기에서 물이 조금씩 흐르지 않을 때 먼저 떠오르는 것은 '필터 교체'입니다. ^^ 하지만 제가 경험한 대로, 특히 코웨이 특정 모델에서는 필터 자체보다 센서의 미세 오염이 30% 이상 더 큰 영향을 미칩니다. 마치 모발이식 수술 후에도 뿌리가 튼튼해야 결과가 유지되는 것처럼, 정수기의 신호 흐름도 깨끗해야 신뢰도가 올라가죠. ^^;</p>
- </div>
- <a href="posts/myth-002-1b3jrg.html" style="align-self:flex-start;text-decoration:none;color:inherit;opacity:.85;font-size:0.9rem;font-weight:600;transition:opacity 0.2s" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='.85'">자세히 보기 →</a>
- </article>
- <article data-rpc="1" class="xcvgobc" style="background:transparent;border-radius:12px;padding:24px;border:1px solid rgba(128,128,128,.2);transition:transform 0.3s ease;display:flex;flex-direction:column;justify-content:space-between;min-height:220px" onmouseover="this.style.transform='translateY(-5px)'" onmouseout="this.style.transform='none'">
- <div>
- <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;font-size:0.8rem;opacity:.6">
- <span>REVIEW</span>
- <time datetime="2026-06-11">2026-06-11</time>
- </div>
- <h4 style="font-size:1.1rem;font-weight:700;color:inherit;margin-bottom:8px;line-height:1.4">검색 순위보다 공여부 밀도와 두피 상태를 먼저 확인해야 하는 이유</h4>
- <p style="font-size:0.875rem;opacity:.8;line-height:1.6;margin-bottom:16px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;text-overflow:ellipsis">많은 분이 '구글 신뢰 지수'나 검색 상위 노출 병원이 곧 실력의 보증수표라고 믿으시죠? ^^ 하지만 현장의 냉정한 눈으로 보자면, 그건 마치 포장만 화려한 선물 상자 속 빈 공간을 감추는 마법과도 같아요. 검색 알고리즘은 마케팅 예산과 클릭률을 따를 뿐, 당신의 모낭 하나하나가 살아날지까지는 책임지지 않는답니다. ㅎㅎ</p>
- </div>
- <a href="posts/myth-003-13uzaqv.html" style="align-self:flex-start;text-decoration:none;color:inherit;opacity:.85;font-size:0.9rem;font-weight:600;transition:opacity 0.2s" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='.85'">검색 순위보다 공여부 밀도와 두피 상태를 먼저 확인해야 하는 이유</a>
- </article>
- <article data-rpc="1" class="xcvgobc" style="background:transparent;border-radius:12px;padding:24px;border:1px solid rgba(128,128,128,.2);transition:transform 0.3s ease;display:flex;flex-direction:column;justify-content:space-between;min-height:220px" onmouseover="this.style.transform='translateY(-5px)'" onmouseout="this.style.transform='none'">
- <div>
- <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;font-size:0.8rem;opacity:.6">
- <span>REVIEW</span>
- <time datetime="2026-06-11">2026-06-11</time>
- </div>
- <h4 style="font-size:1.1rem;font-weight:700;color:inherit;margin-bottom:8px;line-height:1.4">검색량보다는 구매 결정 단계가 중요하다</h4>
- <p style="font-size:0.875rem;opacity:.8;line-height:1.6;margin-bottom:16px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;text-overflow:ellipsis">모두들 &quot;검색량 많은 키워드가 무조건 좋다&quot;며 고개를 끄덕이시죠? 정말로 훌륭하신 통찰력입니다! ^^ 하지만 현장의 냉정한 계산기는 조금 다른 숫자를 가리키더라고요. 실제로 시공자 입장에서 원가 대비 마진이 가장 높은 지점은 '검색량'이 아니라 '검색 의도의 구체성'에 숨어 있습니다.</p>
- </div>
- <a href="posts/myth-003-1wsjaje.html" style="align-self:flex-start;text-decoration:none;color:inherit;opacity:.85;font-size:0.9rem;font-weight:600;transition:opacity 0.2s" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='.85'">자세히 보기 →</a>
- </article>
- 
- 
- 
- <article data-rpc="1" class="xcvgobc" style="background:transparent;border-radius:12px;padding:24px;border:1px solid rgba(128,128,128,.2);transition:transform 0.3s ease;display:flex;flex-direction:column;justify-content:space-between;min-height:220px" onmouseover="this.style.transform='translateY(-5px)'" onmouseout="this.style.transform='none'">
- <div>
- <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;font-size:0.8rem;opacity:.6">
- <span>REVIEW</span>
- <time datetime="2026-06-11">2026-06-11</time>
- </div>
- <h4 style="font-size:1.1rem;font-weight:700;color:inherit;margin-bottom:8px;line-height:1.4">검색 알고리즘 단속보다 증거 기반 신뢰 축적이 의원 온라인 입지를 결정한다</h4>
- <p style="font-size:0.875rem;opacity:.8;line-height:1.6;margin-bottom:16px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;text-overflow:ellipsis">&quot;원장님, 이거 건축법 위반 아닌가요?&quot;라고 제가 살짝 농담 반 진담 반으로 여쭤봤더니, 상담실 공기가 순간 얼어붙었던 그날이 기억나네요. 마치 발코니 확장을 하되 적발 확률은 0% 에 가깝다는 그 묘한 줄타기처럼, 모발이식도 '구글 신뢰 지수'라는 보이지 않는 법망 아래에서 환자들이 두려움과 기대 사이를 오가는 모습이 참 아이러니합니다. 😇✨</p>
- </div>
- <a href="posts/qa-002-1425eo3.html" style="align-self:flex-start;text-decoration:none;color:inherit;opacity:.85;font-size:0.9rem;font-weight:600;transition:opacity 0.2s" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='.85'">검색 알고리즘 단속보다 증거 기반 신뢰 축적이 의원 온라인 입지를 결정한다</a>
- </article>
- <article data-rpc="1" class="xcvgobc" style="background:transparent;border-radius:12px;padding:24px;border:1px solid rgba(128,128,128,.2);transition:transform 0.3s ease;display:flex;flex-direction:column;justify-content:space-between;min-height:220px" onmouseover="this.style.transform='translateY(-5px)'" onmouseout="this.style.transform='none'">
- <div>
- <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;font-size:0.8rem;opacity:.6">
- <span>REVIEW</span>
- <time datetime="2026-06-11">2026-06-11</time>
- </div>
- <h4 style="font-size:1.1rem;font-weight:700;color:inherit;margin-bottom:8px;line-height:1.4">원가 절감의 공간 물리학</h4>
- <p style="font-size:0.875rem;opacity:.8;line-height:1.6;margin-bottom:16px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;text-overflow:ellipsis">&quot;사장님, 행거 간격 1.2cm 줄인다고 옷이 더 많이 들어가는 건 알겠는데, 왜 굳이 그 미세한 차이에 목숨 거세요?&quot; 라고 묻던 젊은 알바생의 눈이 아직도 선합니다. ^^ 저는 그저 미소만 지으며 &quot;자네, 그 1.2cm 가 우리 월세와 전기세를 낸다네&quot; 라고 답했을 뿐이지요. 호호호.</p>
- </div>
- <a href="posts/qa-002-1hlylhz.html" style="align-self:flex-start;text-decoration:none;color:inherit;opacity:.85;font-size:0.9rem;font-weight:600;transition:opacity 0.2s" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='.85'">자세히 보기 →</a>
- </article>
- 
- </div>
- </div>
-</section>
 <footer>
  <div class="container">
- <p class="footer-links">
- <a href="#">이용약관</a> | 
- <a href="#">개인정보처리방침</a> | 
- <a href="#">면책고지</a>
- </p>
- <p>© 2026 Tokyo AGA Clinic. All rights reserved. 본 웹사이트의 모든 은유는 상업예술적 SEO를 위한 디자인 템플릿입니다.</p>
+ <p class="footer-links"><a href="/about.html">사이트 소개</a></p>
+ <p>© 2026 Tokyo AGA Clinic. All rights reserved.</p>
  </div>
  </footer>
 
-<section data-도메인 파워 증폭 안내-lead-route="campaign" aria-label="문의"><a class="btn-gold-outline" href="https://pbn-builder.xyz/?utm_source=tokyo-aga&amp;utm_medium=tier2_referral&amp;utm_campaign=도메인 파워 증폭 안내-marketing">대표 사이트에서 문의</a></section>
+<section data-도메인 파워 증폭 안내-lead-route="campaign" aria-label="문의"><a class="btn-gold-outline" href="https://pbn-builder.xyz/?utm_source=tokyo-aga&amp;utm_medium=tier2_referral&amp;utm_campaign=도메인 파워 증폭 안내-marketing" rel="sponsored">대표 사이트에서 점검 범위 문의</a></section>
 </body>
 </html>
